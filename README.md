@@ -1,170 +1,132 @@
 <!-- Profile README for github.com/Satvik-kumar -->
-<!-- Save as README.md inside a PUBLIC repo named exactly: Satvik-kumar -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Satvik%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Engineer&descAlignY=60&descSize=20" alt="Satvik Kumar banner" />
+<!-- Put README.md + the assets/ folder in a PUBLIC repo named exactly: Satvik-kumar -->
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Namaste+%F0%9F%91%8B+I'm+Satvik;Java+Backend+Engineer+%7C+2+Years+Experience;Spring+Boot+%C2%B7+Microservices+%C2%B7+Kafka+%C2%B7+Redis;Building+scalable%2C+AI-enabled+products)](https://satvik-kumar-website.vercel.app/)
-
-<img src="https://img.shields.io/badge/Open%20to-Java%20Backend%20Roles%20%26%20Freelance-2ea44f?style=for-the-badge" alt="Open to work" />
+<img src="./assets/header.svg" width="100%" alt="Satvik Kumar - Java Backend Engineer" />
 
 <br/>
 
-<a href="https://satvik-kumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/satvik-kumar-3004b4203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:satvikkumar21365@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<!-- <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a> -->
+<a href="https://satvik-kumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/satvik-kumar-3004b4203/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
+<a href="mailto:satvikkumar21365@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&labelColor=0d1117" alt="Email" /></a>
+<!-- <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&labelColor=0d1117" alt="LeetCode" /></a> -->
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<img src="./assets/sec-about.svg" width="100%" alt="01 About me" />
+<img src="./assets/about.svg" width="100%" alt="Terminal card: Satvik Kumar, Java Backend Engineer at LTIMindtree, working on NHPR for Ayushman Bharat Digital Mission, building Nexora, exploring Spring AI, RAG and Agentic AI, open to Java backend roles and freelance" />
 
-I'm a **Java Backend Engineer with 2 years of experience**, building **nationwide-scale Spring Boot microservices** for the **Ayushman Bharat Digital Mission (National Health Authority, Govt. of India)** at **LTIMindtree**.
+<br/><br/>
 
-I like designing clean APIs, event-driven systems, secure services and fast backends, and I'm now moving towards **scalable, AI-enabled products**.
+<img src="./assets/sec-impact.svg" width="100%" alt="02 Impact at a glance" />
+<img src="./assets/stats.svg" width="100%" alt="60+ REST APIs, 78,000+ pharmacists onboarded, 1,000 records per bulk upload, 2 years in production" />
 
-- 🏢 **Software Engineer @ LTIMindtree (LTM)** · Dec 2024 – Present · Noida, India
-- 🏥 Leading backend development and end-to-end integration of the **National Healthcare Professionals Registry (NHPR)**
-- 🚀 Building **[Nexora](https://frontend-eta-two-98.vercel.app/)**, a social & professional networking platform
-- 🤖 Exploring **Spring AI, RAG and Agentic AI** (LangChain, LangGraph)
-- 🎯 **Open to** Java backend roles and **freelance** website / backend projects
-- 📫 Reach me at **satvikkumar21365@gmail.com**
+<br/><br/>
 
----
+<img src="./assets/sec-nhpr.svg" width="100%" alt="03 Experience" />
 
-## 📊 Impact at a Glance
+<img src="./assets/sub-role.svg" width="100%" alt="Role and ownership" />
+<img src="./assets/experience.svg" width="100%" alt="Software Engineer and Integration Owner for the National Healthcare Professionals Registry (NHPR) at LTIMindtree, for Ayushman Bharat Digital Mission (NHA). Dec 2024 to present, Noida." />
+<img src="./assets/lifecycle.svg" width="100%" alt="Integration Owner lifecycle: requirement analysis, technical design, development, partner onboarding, UAT, security clearance, Go-Live, post-production support" />
+
+<br/>
+
+<img src="./assets/sub-arch.svg" width="100%" alt="How it fits together" />
+<img src="./assets/architecture.svg" width="100%" alt="Simplified architecture: State Councils, PCI, PM-JAY and partners connect through the Integration Service Layer (60+ REST APIs, JWT, RBAC) to Kafka, Redis, SQL and MinIO/AWS S3" />
+
+<br/>
+
+<img src="./assets/sub-built.svg" width="100%" alt="What I built" />
+<img src="./assets/work-cards.svg" width="100%" alt="Integration Service Layer, Bulk Onboarding Engine, Event-Driven Workflows, Security and Compliance, Performance Engineering, Document Storage Migration, Automation and Scheduling, CI/CD and Production Support" />
+
+<details>
+<summary><b>Prefer plain text? Read the NHPR summary</b></summary>
+<br/>
+
+**Software Engineer, LTIMindtree (LTM)** · Dec 2024 – Present · Noida, UP
+Integration Owner for the National Healthcare Professionals Registry (NHPR), Ayushman Bharat Digital Mission (NHA, Govt. of India).
+
+- Own the full lifecycle: requirement analysis, technical design, development, partner onboarding, UAT, security clearance, Go-Live and post-production support.
+- Architected 60+ REST API integrations through a centralized Integration Service Layer (authentication, business validation, data transformation, error handling, secure system-to-system communication) with PM-JAY, Pharmacy Council of India, State Boards/Councils, TATA 1MG and other partners.
+- Built the pharmacist onboarding module for 78,000+ registrations, with bulk Excel upload of up to 1,000 records (validation, master-data mapping, async processing, automated error reports).
+- Built a Kafka-based audit trail pipeline and message-broker driven asynchronous Aadhaar authentication workflows.
+- Designed a JWT-based UI token authentication framework with RBAC for internal microservice communication; resolved WASA security audit findings for Go-Live readiness.
+- Improved high-traffic APIs with Redis caching, SQL query optimization, multithreading and service-level refactoring.
+- Built a MinIO-to-AWS S3 document migration pipeline (on-demand retrieval, Base64 delivery) and a weekly cron scheduler that emails professionals with Draft-stage profiles.
+- Contributed to CI/CD and containerized deployments with Jenkins, Docker and Kubernetes; log analysis, monitoring, RCA and production incidents.
+
+</details>
+
+<br/>
+
+<img src="./assets/sec-project.svg" width="100%" alt="04 Projects" />
+
+<img src="./assets/sub-nexora.svg" width="100%" alt="Flagship project" />
+<a href="https://frontend-eta-two-98.vercel.app/"><img src="./assets/nexora.svg" width="100%" alt="Nexora: a social and professional networking platform built with Java, Spring Boot, Spring Security, Hibernate, Kafka and React" /></a>
 
 <div align="center">
 
-| 🔗 **60+** | 👩‍⚕️ **78,000+** | 📦 **1,000** | ⏱️ **2 Years** |
-|:---:|:---:|:---:|:---:|
-| REST APIs designed & integrated | Pharmacists onboarded via backend workflows | Records per async bulk Excel upload | Backend experience in production |
+<a href="https://frontend-eta-two-98.vercel.app/"><img src="https://img.shields.io/badge/Nexora-Live%20Demo-a371f7?style=for-the-badge&labelColor=0d1117" alt="Nexora live demo" /></a>
 
 </div>
 
----
+<br/>
 
-## 🏥 What I Do at NHPR (ABDM / NHA)
+<img src="./assets/sub-features.svg" width="100%" alt="What it does" />
+<img src="./assets/nexora-features.svg" width="100%" alt="Nexora features: profiles and connections, posts and feeds, comments and interactions, opportunity discovery, async notifications, secure by design" />
 
-- **Integration Service Layer:** Designed, developed and integrated **60+ REST APIs** connecting government healthcare systems, State Councils, PCI, PM-JAY and external partners.
-- **Large-scale onboarding:** Built backend workflows supporting onboarding of **78,000+ pharmacists**, including asynchronous bulk processing of up to **1,000 records per Excel upload**.
-- **Event-driven architecture:** Implemented **Apache Kafka** audit processing and asynchronous **Aadhaar authentication** workflows for reliable inter-service communication.
-- **Security:** Implemented **JWT** based UI token authentication and **RBAC**, strengthened API security and resolved security audit findings from the **WASA** assessment.
-- **Performance:** Improved high-traffic APIs using **Redis caching**, **SQL query optimization**, multithreading and service-level refactoring.
-- **Cloud & DevOps:** Integrated **MinIO** and **AWS S3** for document storage; contributed to CI/CD and containerized deployments with **Jenkins, Docker and Kubernetes**.
+<br/>
 
----
+<img src="./assets/sub-nexora-arch.svg" width="100%" alt="How it's built" />
+<img src="./assets/nexora-arch.svg" width="100%" alt="Nexora architecture: React frontend calls Spring Boot REST APIs secured with Spring Security, JWT and RBAC; data goes through Spring Data JPA and Hibernate to the database; Kafka handles notifications and activity feeds; Spring AI and RAG semantic search is in progress" />
 
-## 🚀 Featured Project
+<br/><br/>
 
-### [Nexora](https://frontend-eta-two-98.vercel.app/) — *Your next circle. Your next opportunity.*
+<img src="./assets/sec-stack.svg" width="100%" alt="05 Tech stack" />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: Java, Python, JavaScript, SQL, Spring Boot, Spring Security, Hibernate, Kafka, Redis, MySQL, MongoDB, React, Angular, Docker, Kubernetes, Jenkins, AWS S3, Spring AI, RAG, LangChain, LangGraph" />
 
-A social & professional networking platform for profiles, connections, posts, feeds, comments and opportunity discovery.
+<br/><br/>
 
-- **Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Kafka · React
-- REST APIs secured with **Spring Security, JWT and RBAC**
-- **Kafka** for asynchronous notifications and activity processing
-- 🔨 In progress: **AI-powered semantic search and recommendations** using Spring AI and RAG
+<img src="./assets/sec-achievements.svg" width="100%" alt="06 Achievements and education" />
+<img src="./assets/achievements.svg" width="100%" alt="Hi-Fi and Supercrew Performer of the Quarter (ABDM, NHA); Agentic AI and Generative AI for Everyone (DeepLearning.AI, Oct 2026); B.E. CSE (AI and ML), RNSIT, 2020-2024" />
 
-<a href="https://frontend-eta-two-98.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Nexora-58A6FF?style=for-the-badge" alt="Nexora Live Demo" /></a>
+<br/><br/>
 
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Backend, Messaging & Security**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-0f2027?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0f2027?style=flat-square)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT%20%2B%20RBAC-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Databases & Caching**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**AI & Agentic AI**
-
-![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![LLM](https://img.shields.io/badge/LLMs-412991?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0f2027?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-0f2027?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![Vector DBs](https://img.shields.io/badge/Vector%20Databases-0f2027?style=flat-square)
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 **Hi-Fi and Supercrew Performer of the Quarter** — Ayushman Bharat Digital Mission (NHA)
-- 📜 **Agentic AI & Generative AI for Everyone** — DeepLearning.AI (Oct 2026)
-
-## 🎓 Education
-
-**RNSIT, Bangalore** — B.E. in Computer Science (Artificial Intelligence & Machine Learning), 2020 – 2024 · CGPA 7.35
-
----
-
-## 📈 GitHub Stats
+<img src="./assets/sec-stats.svg" width="100%" alt="07 GitHub stats" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Satvik-kumar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satvik-kumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Satvik-kumar&show_icons=true&count_private=true&hide_border=false&border_color=30363d&border_radius=16&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=a371f7" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satvik-kumar&layout=compact&hide_border=false&border_color=30363d&border_radius=16&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Satvik-kumar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Satvik-kumar&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=F0883E&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=16" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satvik-kumar&theme=tokyonight&hide_border=true" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satvik-kumar&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff&area=true&area_color=a371f7&title_color=58a6ff&hide_border=true&radius=16" alt="Contribution graph" />
 
 </div>
 
----
+<br/>
 
-## 🤝 Let's Connect
-
-I'm open to **Java backend developer roles** and **freelance projects** (websites, backend systems, APIs). If you're building something scalable, let's talk.
+<img src="./assets/sec-connect.svg" width="100%" alt="08 Let's connect" />
+<img src="./assets/connect.svg" width="100%" alt="Let's build something scalable. Open to Java backend roles and freelance projects. satvikkumar21365@gmail.com" />
 
 <div align="center">
 
-<a href="https://satvik-kumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/satvik-kumar-3004b4203/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:satvikkumar21365@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Satvik-kumar&label=Profile%20Views&color=2c5364&style=flat-square" alt="Profile views" />
+<a href="https://satvik-kumar-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/satvik-kumar-3004b4203/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
+<a href="mailto:satvikkumar21365@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&labelColor=0d1117" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Satvik-kumar&label=Profile%20views&color=2c5364&style=flat-square" alt="Profile views" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" alt="footer" />
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
