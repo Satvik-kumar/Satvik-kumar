@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="176" viewBox="0 0 1000 176" role="img">
+<defs><linearGradient id="a0" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity=".25"/></linearGradient><radialGradient id="r0"><stop offset="0" stop-color="#58a6ff" stop-opacity=".22"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient><clipPath id="k0"><rect x="0" y="0" width="232" height="176" rx="16"/></clipPath><linearGradient id="a1" x1="0" x2="1"><stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#a371f7" stop-opacity=".25"/></linearGradient><radialGradient id="r1"><stop offset="0" stop-color="#a371f7" stop-opacity=".22"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient><clipPath id="k1"><rect x="256" y="0" width="232" height="176" rx="16"/></clipPath><linearGradient id="a2" x1="0" x2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#3fb950" stop-opacity=".25"/></linearGradient><radialGradient id="r2"><stop offset="0" stop-color="#3fb950" stop-opacity=".22"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient><clipPath id="k2"><rect x="512" y="0" width="232" height="176" rx="16"/></clipPath><linearGradient id="a3" x1="0" x2="1"><stop offset="0" stop-color="#f0883e"/><stop offset="1" stop-color="#f0883e" stop-opacity=".25"/></linearGradient><radialGradient id="r3"><stop offset="0" stop-color="#f0883e" stop-opacity=".22"/><stop offset="1" stop-color="#f0883e" stop-opacity="0"/></radialGradient><clipPath id="k3"><rect x="768" y="0" width="232" height="176" rx="16"/></clipPath></defs>
+<g opacity="0"><g clip-path="url(#k0)"><rect x="0" y="0" width="232" height="176" fill="#0d1117"/>
+<circle cx="212" cy="20" r="90" fill="url(#r0)"/>
+<rect x="0" y="0" width="232" height="4" fill="url(#a0)"/></g>
+<rect x="0.5" y=".5" width="231" height="175" rx="16" fill="none" stroke="#30363d"/>
+<text x="22" y="72" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#58a6ff">60+</text>
+<text x="22" y="100" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#e6edf3">REST APIs</text>
+<text x="22" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">Designed &amp; integrated through</text>
+<text x="22" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">a centralized Integration Layer</text><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.15s" dur="0.7s" fill="freeze"/></g><g opacity="0"><g clip-path="url(#k1)"><rect x="256" y="0" width="232" height="176" fill="#0d1117"/>
+<circle cx="468" cy="20" r="90" fill="url(#r1)"/>
+<rect x="256" y="0" width="232" height="4" fill="url(#a1)"/></g>
+<rect x="256.5" y=".5" width="231" height="175" rx="16" fill="none" stroke="#30363d"/>
+<text x="278" y="72" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#a371f7">78,000+</text>
+<text x="278" y="100" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#e6edf3">Pharmacists onboarded</text>
+<text x="278" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">Backend workflows supporting</text>
+<text x="278" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">pharmacist onboarding at scale</text><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.35s" dur="0.7s" fill="freeze"/></g><g opacity="0"><g clip-path="url(#k2)"><rect x="512" y="0" width="232" height="176" fill="#0d1117"/>
+<circle cx="724" cy="20" r="90" fill="url(#r2)"/>
+<rect x="512" y="0" width="232" height="4" fill="url(#a2)"/></g>
+<rect x="512.5" y=".5" width="231" height="175" rx="16" fill="none" stroke="#30363d"/>
+<text x="534" y="72" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#3fb950">1,000</text>
+<text x="534" y="100" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#e6edf3">Records per upload</text>
+<text x="534" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">Asynchronous bulk processing</text>
+<text x="534" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">of Excel uploads</text><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.55s" dur="0.7s" fill="freeze"/></g><g opacity="0"><g clip-path="url(#k3)"><rect x="768" y="0" width="232" height="176" fill="#0d1117"/>
+<circle cx="980" cy="20" r="90" fill="url(#r3)"/>
+<rect x="768" y="0" width="232" height="4" fill="url(#a3)"/></g>
+<rect x="768.5" y=".5" width="231" height="175" rx="16" fill="none" stroke="#30363d"/>
+<text x="790" y="72" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#f0883e">2 yrs</text>
+<text x="790" y="100" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#e6edf3">In production</text>
+<text x="790" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">Spring Boot microservices for</text>
+<text x="790" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e">Ayushman Bharat Digital Mission</text><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" begin="0.75s" dur="0.7s" fill="freeze"/></g>
+</svg>
